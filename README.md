@@ -31,6 +31,4 @@ I build websites, develop Python tools, and create content on YouTube.
 <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
 </p>
 
-<h2>📊 GitHub Stats</h2>
-
 <h3>⚡ Code • Create • Learn • Repeat</h3>
