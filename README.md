@@ -11,7 +11,7 @@ I build websites, develop Python tools, and create content on YouTube.
 <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=flat-square&logo=youtube" />
 </a>
 <a href="https://www.linkedin.com/in/ahmed-el3okl-5b7b89458/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" />
+
 </a>
 </p>
 
