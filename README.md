@@ -1,5 +1,5 @@
 
-<h2>Hey 👋, I'm Ahmed (LIEM)</h2>
+<h2>Hey 👋, I'm LIEM_121233</h2>
 
 <p>
 I'm a Web Developer and Python Programmer from Egypt 🇪🇬.
@@ -32,7 +32,5 @@ I build websites, develop Python tools, and create content on YouTube.
 </p>
 
 <h2>📊 GitHub Stats</h2>
-
-<img src="https://github-readme-stats.vercel.app/api?username=liem_121233&show_icons=true&theme=tokyonight" />
 
 <h3>⚡ Code • Create • Learn • Repeat</h3>
